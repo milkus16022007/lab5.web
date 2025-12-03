@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DragNDrop App</title>
+
+  <link rel="stylesheet" href="./css/custom.css" />
+
+  <!-- Bootstrap 5 -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css"
+    integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous" />
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js"
+    integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/"
+    crossorigin="anonymous"></script>
+
+  <!-- UUID library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/uuid/8.2.0/uuid.min.js"></script>
+</head>
+
+<body class="bg-light">
+  <button id="plane-create-button">Create Plane</button>
+  <button id="plane-list-button" class="active">Planes List</button>
+  <div class="container p-3">
+    <div class="row mb-3">
+      <h1 class="text-center w-100">Planes</h1>
+    </div>
+    <div class="row justify-content-center align-items-center">
+      <div class="col-md-4 text-center mb-3">
+        
+      </div>
+      <div class="col-md-4">
+        <ul id="items_container" class="list-group">
+          <!-- Тут будуть літаки -->
+        </ul>
+      </div>
+    </div>
+  </div>
+
+
+  <script src="main.js"></script>
+</body>
+
+</html>
